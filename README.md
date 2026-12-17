@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>面向《欧洲卡车模拟 2》的本地存档修改工具</b><br>
-  免安装 · 纯本地修改 · 改前自动备份
+  未来科技界面 · 纯本地修改 · 改前自动备份
 </p>
 
 <p align="center">
-  <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases/latest"><img src="https://img.shields.io/badge/版本-v1.0.30-4a8fd9?style=flat-square" alt="版本"></a>
+  <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases/latest"><img src="https://img.shields.io/badge/版本-v1.0.34-4a8fd9?style=flat-square" alt="版本"></a>
   <img src="https://img.shields.io/badge/平台-Windows%2010%20%7C%2011-4a8fd9?style=flat-square" alt="平台">
   <img src="https://img.shields.io/badge/游戏-ETS2-4a8fd9?style=flat-square" alt="游戏">
   <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases"><img src="https://img.shields.io/github/downloads/NullPointerExceptionCN/ETS2-Save-Editor/total?style=flat-square&label=%E4%B8%8B%E8%BD%BD&color=4a8fd9" alt="下载量"></a>
@@ -20,6 +20,7 @@
 <p align="center">
   <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases/latest"><b>下载最新版</b></a>
   　·　<a href="#功能一览">功能一览</a>
+  　·　<a href="#界面预览">界面预览</a>
   　·　<a href="#常见问题">常见问题</a>
   　·　<a href="#更新日志">更新日志</a>
 </p>
@@ -30,13 +31,32 @@
 
 直接读取《欧洲卡车模拟 2》的本地存档文件，所见即所得地修改金钱、经验、车库、地图探索、车辆状态等核心数据。所有改动都在本机完成 —— 不联网、不碰游戏本体文件、不改动账号。
 
+- **未来科技界面**：深空蓝黑底色 + 霓虹青紫光晕，18 张功能卡 + 生涯数据面板，数据一目了然
 - **免安装**：一键安装即用，不写注册表、不留后台进程
 - **改前自动备份**：每次写档前自动快照，每个存档槽保留最近 15 份，随时回滚
 - **写前安全校验**：结构异常、数组错位、悬空引用在落盘前拦截
-- **现代 Web 界面**：扁平暗色设计，17 张功能卡 + 生涯数据面板
 
 <p align="center">
-  <img src="docs/screenshots/01-main.png" width="820" alt="界面预览">
+  <img src="docs/screenshots/01-main.png" width="820" alt="生涯数据面板">
+</p>
+
+---
+
+## 界面预览
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/02-economy.png" width="100%" alt="经济数据"></td>
+<td width="50%"><img src="docs/screenshots/03-unlock.png" width="100%" alt="地图解锁"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/04-maintain.png" width="100%" alt="车辆维护"></td>
+<td><img src="docs/screenshots/05-advanced.png" width="100%" alt="进阶功能"></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="docs/screenshots/06-money.png" width="640" alt="修改金币弹窗">
 </p>
 
 ---
@@ -48,7 +68,7 @@
 | **经济数据** | 修改金币（安全上限内一步到位）、修改经验值（可填目标等级，自动换算） |
 | **地图解锁** | 购买所有车库、探索所有城市、解锁所有经销商、全图探索（内置全量数据集，并集合并不覆盖个人进度） |
 | **车辆维护** | 更换卡车、更换挂车（含双挂整体切换）、修理卡车、加满油、无限油量 |
-| **进阶功能** | 设置技能等级、瞬移玩家、开发者模式、整档案备份、备份还原、存档解密 |
+| **进阶功能** | 设置技能等级、瞬移玩家、游戏设置增强（疲劳 / 限速器 / 警察开关）、开发者模式、整档案备份、备份还原、存档解密 |
 
 打开存档即见**生涯数据面板**：账户余额、经验等级、城市 / 经销商 / 车库解锁进度，以及完成货次、累计里程、游戏时间、车队与卡车品牌等运营统计。
 
@@ -108,11 +128,36 @@
 ## 交流与反馈
 
 - 问题反馈：[提交 Issue](https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/issues)
-- 官方交流群：Q群 `1076878297`（[点击加入](https://qm.qq.com/q/haEUDNPFPG)）
+- 官方交流群：Q群 `1087990426`（[点击加入](https://qm.qq.com/q/OZvFofycIc)）
 
 ---
 
 ## 更新日志
+
+### v1.0.34
+
+- **强制更新**：检测到新版本后必须先完成更新才能继续使用（更新窗口无法跳过，关闭即退出程序）
+- **全新未来科技界面**：深空蓝黑底色 + 霓虹青紫光晕，标题 / 卡片 / 按钮 / 弹窗整体换肤，18 张功能卡配图全部重绘
+- **新增「游戏设置增强」**：疲劳模拟、限速器、警察临检按档案一键开关（建议退出游戏后再修改）
+- **弹窗翻新**：全系弹窗改为 Steam 客户端风格；换车 / 换挂列表支持关键字筛选与分组
+- **修复**：招聘司机后可能写入非法城市字段、导致存档无法加载的问题
+- **优化**：更新安装器启动失败时自动重试，并给出明确提示
+：深空蓝黑底色 + 霓虹青紫光晕，标题 / 卡片 / 按钮 / 弹窗整体换肤，18 张功能卡配图全部重绘
+- **新增「游戏设置增强」**：疲劳模拟、限速器、警察临检按档案一键开关（建议退出游戏后再修改）
+- **弹窗翻新**：全系弹窗改为 Steam 客户端风格；换车 / 换挂列表支持关键字筛选与分组
+- **修复**：招聘司机后可能写入非法城市字段、导致存档无法加载的问题
+- **优化**：更新安装器启动失败时自动重试，并给出明确提示
+
+### v1.0.32
+
+- 修复部分弹窗点击应用后无响应（界面一直停在「正在处理」）的问题
+- 操作异常会明确提示原因，不再静默失败
+
+### v1.0.31
+
+- Steam 风格界面改版：整套配色、功能卡配图与弹窗配图同步更新
+- 新增 Steam 云存档检测提示
+- 修复 WebView2 加载界面时的崩溃问题
 
 ### v1.0.30
 
@@ -122,7 +167,7 @@
 
 ### 更早版本
 
-- 全新 Web 界面：扁平暗色设计语言，功能卡 + 生涯数据面板
+- 全新 Web 界面：功能卡 + 生涯数据面板
 - 内置全图探索数据集，支持自定义数据集合并
 - 写档安全体系：写前校验 / 原子落盘 / 自动备份
 - 自动更新：程序内下载，签名 + SHA-256 双重校验
