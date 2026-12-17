@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases/latest"><img src="https://img.shields.io/badge/版本-v1.0.34-4a8fd9?style=flat-square" alt="版本"></a>
+  <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases/latest"><img src="https://img.shields.io/badge/版本-v1.0.35-4a8fd9?style=flat-square" alt="版本"></a>
   <img src="https://img.shields.io/badge/平台-Windows%2010%20%7C%2011-4a8fd9?style=flat-square" alt="平台">
   <img src="https://img.shields.io/badge/游戏-ETS2-4a8fd9?style=flat-square" alt="游戏">
   <a href="https://github.com/NullPointerExceptionCN/ETS2-Save-Editor/releases"><img src="https://img.shields.io/github/downloads/NullPointerExceptionCN/ETS2-Save-Editor/total?style=flat-square&label=%E4%B8%8B%E8%BD%BD&color=4a8fd9" alt="下载量"></a>
@@ -31,7 +31,7 @@
 
 直接读取《欧洲卡车模拟 2》的本地存档文件，所见即所得地修改金钱、经验、车库、地图探索、车辆状态等核心数据。所有改动都在本机完成 —— 不联网、不碰游戏本体文件、不改动账号。
 
-
+- **未来科技界面**：深空蓝黑底色 + 霓虹青紫光晕，18 张功能卡 + 生涯数据面板，数据一目了然
 - **免安装**：一键安装即用，不写注册表、不留后台进程
 - **改前自动备份**：每次写档前自动快照，每个存档槽保留最近 15 份，随时回滚
 - **写前安全校验**：结构异常、数组错位、悬空引用在落盘前拦截
@@ -134,10 +134,9 @@
 
 ## 更新日志
 
-### v1.0.34
+### v1.0.35
 
-- **强制更新**：检测到新版本后必须先完成更新才能继续使用（更新窗口无边框、无法跳过，关闭即退出程序）
-
+- **强制更新**：检测到新版本后必须先完成更新才能继续使用（更新窗口无法跳过，关闭即退出程序）
 
 ### v1.0.32
 
